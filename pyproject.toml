@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "moon_phase"
+version = "0.1.0"
+description = "Precise Moon Phase Calculator using PyEphem"
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+authors = [
+    {name = "Jon R. Fox (mycr0ft)", email = "jon.fox@drfox.com"},
+]
+requires-python = ">=3.8"
+dependencies = [
+    "ephem>=4.0",
+]
+
+[project.scripts]
+moon-phase = "moon:main"
